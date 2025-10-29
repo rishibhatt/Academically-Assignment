@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Axiforma";
+  src: url("/fonts/Axiforma-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,6 +12,7 @@
 :root {
   font-size: 16px;
 }
+
 body {
-  background-color: #fdfdfd;
+  @apply font-myfont bg-[#fdfdfd];
 }
